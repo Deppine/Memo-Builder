@@ -1,0 +1,20 @@
+{
+  "name": "ascg-memo-builder",
+  "version": "1.1.0",
+  "private": true,
+  "description": "สร้าง memo ขอเบิก (INTERNAL MEMORANDUM) แล้วดาวน์โหลดเป็น Word / PDF",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "build": "node scripts/build.js",
+    "build:template": "node src/template/build-template.js",
+    "build:all": "npm run build:template && npm run build",
+    "test": "node scripts/test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "docx": "9.8.1",
+    "jszip": "3.10.1"
+  }
+}
